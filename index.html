@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Yaah Maryam ❤️</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background: linear-gradient(135deg,#ff758c,#ff7eb3,#fad0c4);
+      color:white;
+      overflow-x:hidden;
+      padding:20px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      text-align:center;
+      position:relative;
+      z-index:2;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.17);
+      backdrop-filter:blur(15px);
+      border-radius:30px;
+      padding:30px 20px;
+      box-shadow:0 15px 40px rgba(0,0,0,0.25);
+      margin-top:30px;
+    }
+
+    /* MAIN CIRCLE IMAGE */
+
+    .image-box{
+      width:170px;
+      height:170px;
+      margin:0 auto 20px;
+      border-radius:50%;
+      overflow:hidden;
+      border:5px solid white;
+      box-shadow:0 0 25px rgba(255,255,255,0.8);
+    }
+
+    .image-box img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    h1{
+      font-size:2.5rem;
+      margin-bottom:10px;
+    }
+
+    .arabic{
+      direction:rtl;
+      font-size:1.4rem;
+      color:#fff6bd;
+      margin:15px 0;
+    }
+
+    .message{
+      max-width:650px;
+      margin:15px auto;
+      line-height:1.8;
+      font-size:1rem;
+    }
+
+    button{
+      margin-top:20px;
+      padding:14px 28px;
+      border:none;
+      border-radius:30px;
+      background:white;
+      color:#ff4f7b;
+      font-weight:bold;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.06);
+      background:#fff3a3;
+    }
+
+    #surprise{
+      display:none;
+      margin-top:30px;
+      animation:fadeIn 1s ease;
+    }
+
+    /* GALLERY */
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+      gap:15px;
+      margin-top:25px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:22px;
+      border:3px solid white;
+      box-shadow:0 8px 20px rgba(0,0,0,0.25);
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    /* LOVE BOX */
+
+    .love-box{
+      background:rgba(255,255,255,0.2);
+      border-radius:22px;
+      padding:20px;
+      margin-top:25px;
+      line-height:1.8;
+    }
+
+    /* LETTER */
+
+    .letter{
+      display:none;
+      background:rgba(255,255,255,0.95);
+      color:#444;
+      border-radius:25px;
+      padding:25px;
+      margin-top:25px;
+      line-height:1.8;
+      animation:fadeIn 1s ease;
+    }
+
+    /* HEARTS */
+
+    .heart{
+      position:fixed;
+      bottom:-20px;
+      color:white;
+      font-size:22px;
+      animation:floatUp 6s linear infinite;
+      z-index:1;
+    }
+
+    @keyframes floatUp{
+      from{
+        transform:translateY(0);
+        opacity:1;
+      }
+
+      to{
+        transform:translateY(-110vh);
+        opacity:0;
+      }
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .footer{
+      margin-top:30px;
+      font-size:0.9rem;
+      opacity:0.9;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <!-- MAIN PHOTO -->
+
+      <div class="image-box">
+        <img src="her.jpg.WEBP" alt="Her Picture">
+      </div>
+
+      <h1>Happy Birthday Yaah Maryam ❤️</h1>
+
+      <p class="arabic">
+        كل عام وأنتِ بخير يا أجمل نعمة في حياتي
+      </p>
+
+      <p class="message">
+        Today is your special day and I wanted to create something beautiful
+        with my own hands, my own code, and my own heart just to make you smile.
+      </p>
+
+      <button onclick="showSurprise()">
+        Click For Your Surprise 🎁
+      </button>
+
+      <!-- SURPRISE SECTION -->
+
+      <div id="surprise">
+
+        <h2>For You My Love 💕</h2>
+
+        <p class="arabic">
+          اللهم بارك لها في عمرها وارزقها السعادة والنجاح وراحة القلب
+        </p>
+
+        <!-- GALLERY -->
+
+        <div class="gallery">
+
+          <img src="photo1.jpg.JPG" alt="Picture 1">
+
+          <img src="photo2.jpg.JPG" alt="Picture 2">
+
+          <img src="photo3.jpg.JPG" alt="Picture 3">
+
+          <img src="photo4.jpg.JPG" alt="Picture 4">
+
+        </div>
+
+        <!-- LOVE MESSAGE -->
+
+        <div class="love-box">
+
+          My love, you are not just someone special to me.  
+          You are my happiness, my peace, my favorite person,
+          and one of the most beautiful blessings in my life.
+
+          <br><br>
+
+          I pray this new age brings you peace, success,
+          good health, endless joy, and everything your heart
+          secretly asks Allah for ❤️
+
+        </div>
+
+        <button onclick="showLetter()">
+          Open My Heart Letter 💌
+        </button>
+
+        <!-- LETTER -->
+
+        <div class="letter" id="letter">
+
+          <h2>My Birthday Letter To You ❤️</h2>
+
+          <p>
+            My baby,
+            on this beautiful day, I just want you to know
+            how much you mean to me.
+          </p>
+
+          <br>
+
+          <p>
+            Your smile, your kindness, your presence,
+            and the way you make me feel are things
+            I never take for granted.
+          </p>
+
+          <br>
+
+          <p>
+            May Allah protect you, bless your new age,
+            guide your steps, and make your dreams come true.
+          </p>
+
+          <br>
+
+          <p>
+            Happy Birthday once again my beautiful habibti ❤️
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="footer">
+        Made with love by your Software Engineer 💻❤️
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function showSurprise(){
+
+      document.getElementById("surprise").style.display = "block";
+
+    }
+
+    function showLetter(){
+
+      document.getElementById("letter").style.display = "block";
+
+    }
+
+    function createHeart(){
+
+      const heart = document.createElement("div");
+
+      heart.className = "heart";
+
+      heart.innerHTML = "❤️";
+
+      heart.style.left = Math.random() * 100 + "vw";
+
+      heart.style.animationDuration =
+      (Math.random() * 3 + 4) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+
+        heart.remove();
+
+      },7000);
+
+    }
+
+    setInterval(createHeart,500);
+
+  </script>
+
+</body>
+</html>
